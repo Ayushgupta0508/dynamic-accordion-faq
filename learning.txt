@@ -1,0 +1,8 @@
+event delegation: ye javascript technique hai , hm isme parent pe listener lagate hai. (pure child pe lagane ke banaye) , or ye kaam krta hai bez of event bubbling . jab parent pe listener laga hai , or jab hm child pe click krte hai , ab child pe hm koi listener to lagaye nhi to wo parent pe chala jata hai or waha jo listener laga hai , wo khud pe laga leta hai or yahi huaa event propogating.
+
+// event.target:
+jab hai event ke callback me koi parameter lete hai or jese event then event.target : hmko hamsa wo return krta hai jispe hm click krte hai. jo v uss contener me hai or jaha hm kiye hai waha jo item hai wo hmko return me milega. jese button, span, pura container...
+
+// closest: ye hmko ander se bahar le jane ke liye deta hai. jab hm ander kisi ele pe click krte hai to wo nearest parent ele khojta hai or return krta hai. 
+closest : ke ander css selector string chahiye hota hai.
+".accordion-btn" , ".accordion-item" yesa kuch na ki "event.target.closest(accordionBtn)" , "event.target.closest(".accordionBtn")" yesa kuch. 
